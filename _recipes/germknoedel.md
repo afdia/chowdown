@@ -11,8 +11,6 @@ images:
     description: Dieselben Knödel nach 45min Rastzeit sind noch größer
   - image: ../images/germknoedel_oel.webp
     description: Mit (Oliven)-öl lassen sich die Knödel super vom Backpapier lösen. Im Topf waren sie riesig sind aber dann leider zusammengefallen. Vmtl weil ich den Teilg aufs Öl fallen lies und gefaltet habe. Das Öl hat sich aber schwer verbunden Beim nächsten Mal Öl nur direkt vorm Lösen vom Backpapier runtergegeben. Hat super funktioniert, sind aber wieder zusammengefallen (beide Öl Versuche waren aber auch mit frischem Germ, evtl liegts daran?)
-  - image: ../images/germknoedel_plastikbox.webp
-    description: Die Germknödel wie üblich gehen lassen und die fertig aufgegangenen Knödel in einer Plastikbox einfrieren. Nach 30min nochmal kurz durchrütteln, dann frieren sie garantiert nirgendwo am Rand der Box an. Das Bild zeigt sie wie wir sie nach paar Tagen aus dem Tiefkühler rausgenommen haben
   - image: ../images/germknoedel_sieb.webp
     description: Hier sieht man wie man ein Knödel mit einem Sieb im Dampf zubereiten kann anstatt es direkt ins Wasser zu legen
   - image: ../images/germknoedel_sieb2.webp
@@ -23,6 +21,12 @@ images:
     description: Man kann aus dem Teig auch 4  kleinere Knödel formen
   - image: ../images/germknoedel_vier_fertig.webp
     description: Macht man dann 2 Knödel in jeweils 2 Töpfen gehen sie nicht gut auf (beide am Teller waren in 1 Topf), daher besser nur 2 Stück formen wenn man alle sofort isst
+  - image: ../images/germknoedel_plastikbox.webp
+    description: Die Germknödel wie üblich gehen lassen und die fertig aufgegangenen Knödel in einer Plastikbox einfrieren. Nach 30min nochmal kurz durchrütteln, dann frieren sie garantiert nirgendwo am Rand der Box an. Das Bild zeigt sie wie wir sie nach paar Tagen aus dem Tiefkühler rausgenommen haben
+  - image: ../images/germknoedel_gekocht_gefrohren1.webp
+    description: Versuchsweise fertig gekochtes Knödel eingefrohren
+  - image: ../images/germknoedel_gekocht_gefrohren2.webp
+    description: Das gekocht eingefrohrene Knödel paar Tage später genauso wie frischen Knödel 20min zubereitet. Schmeckt sehr gut, nur unten war es zu gatschig. Evtl kürzer kochen oder dämpfen?
 
 ingredients:
   - 250g Weizenmehl

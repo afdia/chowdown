@@ -57,3 +57,6 @@ directions:
   - Die Topfen-Füllung kann man super dazuessen (dann evtl weniger Marmelade rein dafür Biskuit bestreichen)
   - Will man die Topfen-Füllung einfüllen, vorab etwas einrollen und Teig für ca 30sek "an die Biegung gewöhnen". Ausrollen und (evtl nur halbe) Füllung gleichmäßig darüber verteilen. Erneut einrollen und in gerollter Form auskühlen lassen (damit es die Form behält)
 ---
+
+Varianten:
+* Füllen mit Marillenmarmelade + darüber angeröstete Mandelsplitter streuen, danach einrollen. Passt super!

@@ -11,6 +11,8 @@ images:
     description: Kleine Champignons (als Ganzes) und Brokkoli sind am besten!
   - image: ../images/gebackenes_gemuese_spargel.webp
     description: Spargel schälen (mit Schäler der Rillen macht) und wie üblich panieren (nicht vorab blanchieren) wird auch sehr gut aber nicht so gut wie Champignons und Brokkoli. Daneben am Bild gelbe Zucchini die auch sehr gut waren
+  - image: ../images/gebackener_emmentaler.webp
+    description: Gefrohrener Emmentaler (vmtl reicht aber auch Kühlschrank) 2x panieren, dann rausbacken. Wird sehr gut aber ist sehr sättigend. Durchs Tiefkühlen war der Käse innen noch nicht geschmolzen, also entweder etwas langsamer rausbacken oder nicht einfrieren
 
 ingredients:
   - Zucchini, Champignons (große wie Zucchinis in Scheiben), Brokkoli, Kürbis, Karfiol, Karotten (längliche Streifen in Mitte halbiert)

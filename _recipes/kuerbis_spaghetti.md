@@ -37,3 +37,5 @@ directions:
 ---
 
 Variante 1 im Backrohr war nicht so gut, im Topfs wars schon besser, aber in der Pfanne mit Zwiebelwürfel und Suppenwürze wars dann wirklich super!
+
+Nächstes Mal evtl getrocknete Tomaten oder Walnüsse dazugeben?

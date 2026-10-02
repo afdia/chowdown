@@ -25,6 +25,8 @@ images:
     description: Eisbergsalat Dressing mit Tomatenpesto und dunklem Balsamicoessig
   - image: ../images/antipasti_vogerl_kaeferbohnen.webp
     description: Vogerlsalat, Käferbohnensalat, Eier etc. Pizzabrot passt super dazu, Peppersweet schmecken leider zu sehr nach Schafkäse daher passen sie nicht so gut
+  - image: ../images/antipasti_joghurtdressing_salat.webp
+    description: Grüner Salat mit Joghurtdressing (siehe anderes Rezept) passt super dazu (neben getrockneten Tomaten, Gurkenscheiben, Eier, Mais). Auf Mozzarella trotzdem etwas Balsamico geben!
   - image: ../images/antipasti_broetchen.webp
     description: Hirsebrot mit Billa Bio Tomatenaufstrich, darüber Mozzarella Scheiben, etwas dickflüssiger Balsamico, etwas Olivenöl und Gute Laune bzw Pizzagewürz. Schmeckt super
   - image: ../images/antipasti_papaya.webp
