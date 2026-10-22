@@ -26,7 +26,7 @@ ingredients:
 
 directions:
 - Nudeln in ca 1,5l Wasser kochen (also recht wenig). 3min kürzer als auf Packungsangabe kochen
-- 5min bevor die Nudeln fertig sind einigen schwarzen Pfeffer grob in Pfanne reiben und auf Stufe 9 aufdrehen
+- 5min bevor die Nudeln fertig sind einigen schwarzen Pfeffer grob in Pfanne (TESTEN - Edelstahlpfanne! lt Vincenzo gut geeignet) reiben und auf Stufe 9 aufdrehen
 - Pfeffer ab und zu schwenken und wenn man ihn riecht (1-2min?) 1 Kochlöffel Nudelwasser reinlöffeln und immer wieder umrühren (jetzt sollte Pfeffer weich sein und Pfanne nicht zerkratzen)
 - Parmesan fein reiben, in Schüssel geben und 1/2 Kochlöffel Nudelwasser draufgeben und umrühren
 - Wenn Nudeln fertig sind, in Pfanne heben (nicht absieben weil man Wasser noch braucht) und 2 Kochlöffel Wasser dazugeben.

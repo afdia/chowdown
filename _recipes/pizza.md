@@ -21,8 +21,6 @@ images:
     description: ca 80g von den 400g Mehl durch Ja! Hartweizenmehl (Pizza und Pastamehl) ersetzt. Schmeckt super und ist viel rescher als sonst. Eine nette Abwechslung
   - image: ../images/pizza_san_marzano.webp
     description: 1 Dose San Marzano Tomaten statt Mutti nehmen. Ist ganz ok aber leider zu flüssig und säuerlich, Mozzarella schmilzt dann auch nicht so gut
-  - image: ../images/pizza_brot.webp
-    description: Pizzateig wie üblich machen aber nur 1/4 Sackerl Hefe, dafür ca 2g Zucker. Wenn Teig fertig, halbieren und jede Hälfte in eine eingeölte Schüssel geben; Teig außen ölig und Schüssel innen ölig (Bild links oben). Dann mit Plastikfolie zudeckt für bis zu 7 Tage im Kühlschrank gehen lassen (Bild links unten). Rausnehmen, mit Unterseite nach oben auf Backpapier geben, Olivenöl oben drauf und Pfeffer bzw Sesam bzw Knoblauchpulver. Dann Backpapier auf Blech welches im 300°C Ofen mit aufgeheizt wurde geben und 8min ins Rohr geben (Bild rechts oben). Ist geschmacklich super, ähnlich Sauerteig. Alternativer Versuch mit Baguetteteig war auch gut aber zu kurz gerastet
   - image: ../images/pizza_oberhitze.webp
     description: Testweise nur Grill/Oberhitze + oberste Schiene nutzen. Die Pizza schaut zwar gut aus aber es dauert recht lang und der Boden ist zu weich bzw die Pizza zerreißt beim Rausnehmen. Lieber 300°C Ober Unterhitze mittlere Schiene nehmen
   - image: ../images/pizza_doppelte_groesse.webp
