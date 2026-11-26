@@ -17,6 +17,10 @@ images:
     description: Anschließend belegt man die Pizza beliebig (1 Mozzarella reicht den man mit den Fingern zerreißt)
   - image: ../images/pizza_sauerteig_tonno.webp
     description: So sieht die fertige Tonno aus
+  - image: ../images/pizza_sauerteig_spinat.webp
+    description: Spinatpizza passt auch sehr gut
+  - image: ../images/pizza_sauerteig_thunfisch_gemuese.webp
+    description: Eine weitere Tonno mit Paprika und oben im Eck etwas Spinat der übrig geblieben ist
   - image: ../images/pizza_sauerteig_cardinale.webp
     description: Auch Cardinale wird super
 

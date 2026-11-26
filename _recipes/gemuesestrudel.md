@@ -9,6 +9,8 @@ images:
     description: Variante mit ca 400g Kartoffeln, 1 Brokkoli, 5 Stück Tiefkühlspinat und ca 200g Tiefkühlerbsen; dazu Tsatsiki. Ergebnis war super!
   - image: ../images/gemuesestrudel_suesskartoffel_brokoli.webp
     description: Variante mit Brokkoli statt Spinat und 50% Kartoffel 50% Süßkartoffel
+  - image: ../images/gemuesestrudel_kohlrabi_erbsen_karotten.webp
+    description: Variante mit Kohlrabi, Erbsen, Karotten statt Spinat war auch sehr gut
 
 components:
   - Kartoffeln

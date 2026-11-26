@@ -25,7 +25,7 @@ ingredients:
 - 280g lauwarmes Wasser (evtl -10 oder -20g)
 - 80g gehackte Walnüsse
 - 80g Erbsen (tiefgekühlt)
-- 80g Karotte (wenn nicht vorhanden dann ca 120g Erbsen und Nüsse)
+- 80g Karotte grob gerieben (wenn nicht vorhanden dann ca 120g Erbsen und Nüsse)
 
 directions:
 - Walnüsse grob hacken (jede in ca 4 Teile zerteilen), Karotten grob reiben

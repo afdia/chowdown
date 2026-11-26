@@ -24,7 +24,7 @@ components:
 
 ingredients:
   - Die fertigen Tortillas mit Alufolie zudecken damit sie warm bleiben und der Dampf sie besser rollbar macht
-  - Rucola oder Eisbergsalat, Mais, geriebene Karotten, Tomaten-, Paprika-, Gurken-, Mozzarellawürfel, Thunfisch, gebratener Halloumi
+  - Rucola oder Eisbergsalat, Mais, geriebene Karotten, fein geschnittenes Rotkraut, Tomaten-, Paprika-, Gurken-, Mozzarellawürfel, Thunfisch, gebratener Halloumi
 
 directions:
   - Tortillas zubereiten und füllen

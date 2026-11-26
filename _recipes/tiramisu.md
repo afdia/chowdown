@@ -20,7 +20,7 @@ images:
   - image: ../images/tiramisu_heidelbeere.webp
     description: 250g Tiefkühl-Heidelbeeren auftauen lassen und zwischen Biskotten und Puddingcreme schichten. Biskotten haben wir diesesmal gar nicht eingetunkt dadurch waren sie innen noch trocken und rescher aber in Summe war es auch sehr gut (optional die Heidelbeeren mit 50g Rum vermischen, dann ist es aber wässriger also nicht unbedingt besser)
   - image: ../images/tiramisu_kirschlikoer_rest_biskuit.webp
-    description: Reste von 1. Obsttortenversuch zu Tiramisu verarbeitet. In Kirschlikör getunkt. Ohne Butter, nur Vanillepudding+Schlagobers. War auch sehr gut!
+    description: Reste von 1. Obsttortenversuch zu Tiramisu in hoher Glasform verarbeitet. In Kirschlikör getunkt. Ohne Butter, nur Vanillepudding+Schlagobers. War auch sehr gut!
 
 ingredients:
   - 200g Vollkorn Biskotten
