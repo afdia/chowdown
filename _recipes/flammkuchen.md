@@ -10,7 +10,7 @@ ingredients:
   - 9g Salz
   - 1/4 Germwürfel
   - 20g Olivenöl
-  - 70g Sauerrahm (oder Clever Creme Fraiche) sehr dünn aufstreichen + Salz, Pfeffer
+  - 70g Sauerrahm (oder Clever Creme Fraiche bzw Frischkäse+etwas Milch) sehr dünn aufstreichen + Salz, Pfeffer
   - Zum Belegen 1 rote Zwiebel, 1 große Dose Thunfisch, 1/2 roter Spitzpaprika, 1/2 Glas Mais
 
 images:
@@ -34,6 +34,8 @@ images:
     description: Salami passt auch sehr gut als Belag
   - image: ../images/flammkuchen_spinat.webp
     description: Spinat passt ebenfalls sehr gut
+  - image: ../images/flammkuchen_frischkaese.webp
+    description: Kräuterfrischkäse mit etwas Milch vermischt und statt Sauerrahm draufgestrichen. Passt auch sehr gut, aber Sauerrahm ist besser
   - image: ../images/flammkuchen_kuehlschrank.webp
     description: Bleibt ein Flammkuchen übrig kann man ihn super im Kühlschrank aufheben und am nächsten Tag kurz im Backrohr aufbacken oder direkt essen (beides probiert; beides super)
   - image: ../images/flammkuchen_pizzabelag.webp

@@ -23,25 +23,24 @@ images:
     description: Das Gitter geht sich im Kühlschrank aus
   - image: ../images/kardinalschnitte_marillenmarmelade.webp
     description: Marillenmarmelade passt auch sehr gut. Hier hatten wir kein ganzes Ei im Biskuit wodurch es härter war (und 250g Schlagobers sind etwas zu viel). Sonst wars aber sehr gut
+  - image: ../images/kardinalschnitte_klein.webp
+    description: Alle Zutaten halbiert (Baiser 3 Eiklar, 90g Zucker - d.h. testweise etwas mehr - Biskuit 3 Dotter 1 Ei 24g Zucker, 35g Mehl, 2g Backpulver). 140° Ober/Unterhitze für 1h 10min lassen (https://www.youtube.com/watch?v=AZkYtMsSCQo). Biskuit hab ich leider versaut und sofort Mehl reingegeben wodurch es zu fest war. Ist leider zerlaufen und Eischnee war eher wie Witwenküsse aber klebriger. Nach 1 Tag im Kühlschrank war das klebrige weg und sie war schön saftig und gut!
 
 ingredients:
 - "Baiser: 6 Eiklar, 160g Zucker (Evtl Eiklar abwiegen und als Multiplikator aufschreiben weil Ei-Gewicht oft schwankt), etwas Salz"
-- "Biskuit: 6 Eidotter, 1 Ei, 40g Zucker, 8g Vanillezucker, 70g Mehl, etwas Salz"
-- "Füllung: 150g Ribisel- oder Marillenmarmelade (auf jeden Fall eine säuerliche), 200g (war Anfangs 250 aber 200 müssten reichen) Schlagobers"
+- "Biskuit: 6 Eidotter, 1 Ei, 40g Zucker, 8g Vanillezucker, etwas Salz, evtl 4g oder 8g Backpulver damit es besser hält. Später 70g Dinkel-Mehl dazusieben"
+- "Füllung: 150g Ribisel- oder Marillenmarmelade (auf jeden Fall eine säuerliche), 200g (früher 250g) Schlagobers"
+- Man kann auch alle Zutaten halbieren für eine kleinere Kardinalschnitte
 
 directions:
-- 6 Eier trennen, Dotter in Glas sammeln, Eiklar in Schüssel mit einer Prise Salz und 80g Zucker mit Küchenmaschine (breiter Haken) vermischen und wenn es luftiger wird, die restlichen 80g Zucker dazugeben, dann fertig mixen bis es fester Baiser ist
-- EVTL nächstes Mal Baiser jetzt gleich auf Backblech verteilen und dann in derselben Schüssel Biskuit machen (so braucht man nur 1 Schüssel und arbeitet die übrige Basiermasse ins Biskuit ein, früher hatte ich hier 2 Schüsseln). Zu den 6 Dotter kommt 1 Ei, Zucker, Vanillezucker und eine Prise Salz, dann gut mit Küchenmaschine (breiter Haken) vermischen
-- Wenn es fertig aussieht, 70g Dinkel-VK-Mehl reinsieben und vorsichtig unterheben während man die Schüssel dreht
-
-- Backrohr auf 160°C Umluft vorheizen (evtl das nächste Mal 140° Ober/Unterhitze für 1h 10min lassen (https://www.youtube.com/watch?v=AZkYtMsSCQo) evtl ist Schnee dann trocken und geht nicht zusammen; alternativ wie in https://www.chefkoch.de/rezepte/344931118796885/Kardinalschnitten.html danach noch 50min bei 50° im Rohr lassen damit es austrocknet)
+- 6 Eier trennen, Dotter in Glas sammeln, Eiklar in Schüssel mit einer Prise Salz und Hälfte des Baiser-Zucker mit Küchenmaschine (breiter Haken) vermischen und wenn es luftiger wird, den restlichen Baiser-Zucker dazugeben, dann fertig mixen bis es fester Baiser ist (evtl einfach alles sofort zusammengeben)
 - Backpapier auf Blech geben (evtl mit etwas Wasser unten damit es sich nicht aufrollt)
-- Dann Spritzsack nehmen, unten aufschneiden, Hälfte vom Baiser einfüllen und in 3 Bahnen verteilen und Quadrate abschließen (siehe Foto). Dann restlichen Baiser einfüllen und wiederholen. Den Spritzsack direkt auf Backpapier aufsetzen und aufdrücken damit es aufquilt und die länglichen Bahnen nicht zu dünn sind (ansonsten muss man oben nochmal weitere Schichten auftragen bis der Baiser verteilt ist
-- Wenn Masse übrig bleibt, Rest zu Biskuitmasse dazugeben
-- Danach Biskuitteig in Spritzsack füllen (Achtung - ist flüssiger als Baiser, daher über Schüssel einfüllen, am Besten zu zweit wo einer den Sack hält und der andere einfüllt) und in die Lücken füllen bis alles verteilt ist (siehe Foto)
-- Blech ins Backrohr für ca 15-20min ins Rohr geben. Ziel ist dass das Baiser nicht zu braun wird aber das Biskuit schön durch ist
-
-- 5-10 Minuten auskühlen lassen (nötig damit Schlagobers nicht heiß wird weil es sonst zusammenfällt), Backpapier drauflegen und umdrehen. Danach Backpapier abziehen
+- Dann Spritzsack nehmen, unten aufschneiden, Hälfte vom Baiser einfüllen und in 3 Bahnen verteilen und Quadrate abschließen (siehe Foto). Dann restlichen Baiser einfüllen und wiederholen. Den Spritzsack direkt auf Backpapier aufsetzen und aufdrücken damit es aufquilt und die länglichen Bahnen nicht zu dünn sind; ansonsten muss man oben nochmal weitere Schichten auftragen bis der Baiser verteilt ist
+- Danach in die Schüssel 6 Dotter und 1 Ei, Zucker, Vanillezucker und eine Prise Salz geben und gut mit Küchenmaschine (breiter Haken) vermischen
+- Wenn es fertig aussieht, 70g Dinkel-VK-Mehl und Backpulver reinsieben und vorsichtig unterheben während man die Schüssel dreht
+- Biskuitteig in Lücken des Baiser füllen bis alles verteilt ist (direkt mit Teigkarte; Spritzsack geht auch aber ist mühsamer)
+- Backrohr auf 160°C Umluft vorheizen + Blech ins Backrohr für ca 15-20min ins Rohr geben, dann einen Kochlöffel zwischen die Backrohrtür stecken und weitere 50 Minuten bei 50°C im Rohr lassen, damit die Masse trocknen kann und nicht klebt (siehe https://www.chefkoch.de/rezepte/344931118796885/Kardinalschnitten.html)
+- Vollständig auskühlen lassen (nötig damit Schlagobers nicht heiß wird weil es sonst zusammenfällt), Backpapier drauflegen und umdrehen. Danach Backpapier abziehen
 - Marmelade in Schüssel geben und mit Schneebesen verrühren damit sie nicht verklumpt und auf beiden Hälften der Kardinalschnitte verteilen
 - Das Schlagobers aufschlagen und auf eine der 2 Seiten verteilen
 - Danach die Hälfte ohne Schlagobers vorsichtig auf die Hälfte mit Schlagobers auflegen und seitlich etwas zusammendrücken, damit sie etwas höher wird

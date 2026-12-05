@@ -8,6 +8,8 @@ components:
   - Gemüsebrühe
 
 images:
+  - image: ../images/griesnockerlsuppe_topf.webp
+    description: Der Topf mit Gemüsesuppe und darüber die Griesnockerl
   - image: ../images/griesnockerlsuppe_violett.webp
     description: Nimmt man violette Karotten färbt sich die gesamte Suppe. Die Griesnockerl sind außen eingefärbt aber innen gelb.
   - image: ../images/griesnockerlsuppe_violett_nudeln.webp
@@ -15,7 +17,7 @@ images:
 
 ingredients:
   - 1 Ei abwiegen [zb 50g]
-  - Ei * 0,66g Butter [zb 33g]
+  - Ei * 0,60g Butter [zb 30g]
   - Ei * 1,32g Hartweizengries [zb 66g]
   - Ei * 0,12g Salz [zb 0,6g]
   - Suppenwürze für Suppe

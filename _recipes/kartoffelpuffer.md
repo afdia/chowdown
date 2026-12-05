@@ -15,6 +15,8 @@ images:
     description: 50% Kartoffeln 50% Süßkartoffeln, 2 Eier. Saugt viel mehr Fett, braucht mehr Hitze und wird leider nicht resch. Geschmacklick trotzdem recht gut (insbesondere die späteren Durchgänge wenn man einiges an Mehl dazugegeben hat)
   - image: ../images/kartoffelpuffer_mit_karotte.webp
     description: Am Schluss 2 Karotten dazugerieben (Kartoffelsorte Glorietta) mit Sauerkraut (recht stark angerösteter Zwiebel). Hat super geschmeckt!
+  - image: ../images/kartoffelpuffer_dunkel_sauerkraut.webp
+    description: Puffer aus Blaue Elise Kartoffeln + Sauerkraut. Interessant aber die Kartoffeln waren nicht optimal für Puffer
 
 ingredients:
   - 750g Kartoffeln

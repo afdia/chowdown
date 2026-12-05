@@ -2,7 +2,6 @@
 layout: recipe
 title: "Letscho"
 image: letscho.webp
-category: Salate und Aufstriche
 
 images:
   - image: ../images/letscho_eingefrohren.webp

@@ -1,7 +1,6 @@
 ---
 layout: recipe
 title: "Rotkraut"
-compTitle: "Rotkraut"
 image: rotkraut.webp
 
 ingredients:

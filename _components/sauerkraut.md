@@ -2,7 +2,6 @@
 
 layout: recipe
 title: "Sauerkraut"
-compTitle: "Sauerkraut"
 image: sauerkraut.webp
 
 ingredients:

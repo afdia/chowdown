@@ -15,6 +15,8 @@ images:
     description: Mit der Teigmenge kann man 2 Blech machen. Zuerst das Gitter rein, dann das Blech
   - image: ../images/pizza_schnecken_nach_dem_backen.webp
     description: Dasselbe nach ca 18min im Rohr
+  - image: ../images/pizza_schnecken_speck.webp
+    description: 3 Varianten mit Speck. Die linken 2 haben Speckstreifen direkt drinnen wodurch Trennen mit Faden schwer wird (Speck hängt und schneidet schwer) und Geschmack geht unter. Die mittleren 3 haben oben etwas Speck und die rechten 2 haben rundherum Speck. Die beiden Varianten sind sehr gut geworden, also wenn dann so machen (aber sind auch ohne Speck super und intensiv im Geschmack durch Käse)
   - image: ../images/pizza_schnecken_ausgelaufen.webp
     description: Hier sieht man die 3. Rolle wo der Käse stark ausgelaufen ist. Vmtl wars zuviel Käse (oder zuviel Mozzarella, Feuchtigkeit weils der Rest vom Käseteller war mit mehr Flüssigkeit als vorher). Geschmacklich schon gut aber eben nicht mehr schön. Die Pizzastangerl waren OK aber trocken, die muss man wie Pizza bei 300°C machen damit sie nicht so hart werden
   - image: ../images/pizza_schnecken_muffinform.webp

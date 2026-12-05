@@ -1,7 +1,6 @@
 ---
 layout: recipe
 title: "Röstzwiebel"
-compTitle: "Röstzwiebel"
 image: roestzwiebel.webp
 
 images:
