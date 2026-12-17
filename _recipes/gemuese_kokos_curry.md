@@ -12,6 +12,8 @@ images:
     description: Kohlrabi statt Brokkoli passt auch super. Am Ende etwas Sojasauce dazugegeben zum Abschmecken!
   - image: ../images/gemuese_kokos_curry_sellerie.webp
     description: Stangensellerie, 1 Packung Suppengemüse (Karotten, Peterwurzen, Knollensellerie, Lauch), 1 Kohlrabi, 2 Knoblauchzehen, Ingwer. Sonst wie in diesem Rezept zubereitet, war ausgezeichnet!
+  - image: ../images/gemuese_kokos_curry_brokkoli_sellerie.webp
+    description: Variante mit Brokkoli und Stangensellerie passt auch ausgezeichnet. Haben wir etwas flüssiger gelassen und wurde eines der besten Currys
   - image: ../images/gemuese_kokos_bratkartoffeln.webp
     description: Statt Reis passen Bratkartoffeln (oder wie hier Ofenkartoffeln wie beim Ofengemüse Rezept zubereitet) sehr gut. In dem Fall statt Kokosmilch etwas Schlagobers genommen, ist auch sehr gut! Gemüse war Brokkoli, Kohlrabi, Karotte, Lauch. Sesam kurz bei Stufe 7-8 angeröstet und am Schluss drübergegeben. Passt super!
   - image: ../images/gemuese_kokos_bratkartoffeln_wrenkh.webp
