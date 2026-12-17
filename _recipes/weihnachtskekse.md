@@ -22,7 +22,7 @@ ingredients:
 - 75g Staubzucker (inkl. 1 Packung Vanillezucker)
 - 150g Butter (kalt!) (war früher nur 140g)
 - 1/2 Pkg Backpulver
-- 1 Ei
+- 1 Ei (oder 2 Eidotter wenn man das Eiklar anders verwendet)
 
 directions:
 - Butter in kleinen Scheiben/Stücken herunterstechen und in Schüssel geben. Dann ca 30min stehen lassen damit sie etwas weicher wird

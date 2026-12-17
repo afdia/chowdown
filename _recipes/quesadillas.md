@@ -33,7 +33,7 @@ images:
     description: Champignonfüllung mit Spinat, aber statt Paprika Karotten, Peterwurzen, Zucchini. War ausgezeichnet!
 
 ingredients:
-  - 200g Cheddar (Gouda, Bergbaron oder Butterkäse passen NICHT)
+  - 200g Cheddar (Gouda, Bergbaron oder Butterkäse passen nicht. Auch nicht Cheddar mit Parmesan mischen den man übrig hat, passt alles nicht!)
   - "Champignonfüllung: 500g Champigons, 1 Spitzpaprika, 1/2 Glas Mais, einige Zwiebelwürfel, 1Pkg frischen Spinat (wenn TK dann in Wasser kochen und absieben) 1EL Petersilie, Salz, Pfeffer"
   - "Gemüsefüllung: 400g TK Spinat (2-3h vorher rausnehmen und auftauen lassen), 1-2 Spitzpaprika, 1 Zucchini, 1/2 Glas Mais, 1 Dose Bohnen oder 500g Champignons (nicht beides oder 2x Bohnen, sonst schmeckt man nur Bohnen), 1/2 Zwiebel, 1-2 Peterwurzen bzw Petersilie, 1 gr Knoblauchzehe, Salz, Pfeffer"
   - "Mozzarellafüllung: 200g Mozzarella, 50g Gouda, 300g Cocktailtomaten, etwas Basilikum, Olivenöl, Salz, Pfeffer"
